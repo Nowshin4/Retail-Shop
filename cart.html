@@ -1,0 +1,86 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Cart — Shopsery</title><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body>
+    <header class="header">
+      <div class="container nav">
+        <div class="topbar"><div class="logo">Shopsery</div><div class="small">Modern fan gear • Charity-focused</div></div>
+        <div class="menu">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="customize.html">Customize</a>
+          <a href="about.html">About</a>
+          <a href="wholesale.html">Wholesale</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="kv">
+          <input class="search" placeholder="Search products, teams..." />
+          <a href="account.html" class="small">Account</a>
+          <a class="cta" href="cart.html">Cart <span id="cart-count" style="background:#fff;color:var(--primary);padding:2px 6px;border-radius:12px;margin-left:8px">0</span></a>
+        </div>
+      </div>
+    </header>
+    <main><section class='container section'><h2 class='section-heading'>Hero</h2><div class='hero-anim card'><img src='https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=900&auto=format&fit=crop' style='width:100%;height:320px;object-fit:cover;border-radius:10px'></div></section><section class='container section'><h2 class='section-heading'>Products</h2>
+    <div class="card-item">
+      <img src="https://via.placeholder.com/520x380?text=Prod1" alt="Product 1">
+      <div class="badge">World Cup 2026</div>
+      <h3 style="margin-top:8px">Product 1</h3>
+      <p class="small" style="margin-top:6px">High-quality fan gear.</p>
+      <div class="price">$30.99</div>
+      <div style="margin-top:8px;display:flex;gap:8px">
+        <button class="cta" data-add='{"id": "p-a-1", "title": "Product 1", "price": 30.99}'>Add to Cart</button>
+        <a class="small" href="product.html?id=p-a-1">View</a>
+      </div>
+    </div>
+    
+    <div class="card-item">
+      <img src="https://via.placeholder.com/520x380?text=Prod2" alt="Product 2">
+      <div class="badge">World Cup 2026</div>
+      <h3 style="margin-top:8px">Product 2</h3>
+      <p class="small" style="margin-top:6px">High-quality fan gear.</p>
+      <div class="price">$31.99</div>
+      <div style="margin-top:8px;display:flex;gap:8px">
+        <button class="cta" data-add='{"id": "p-a-2", "title": "Product 2", "price": 31.99}'>Add to Cart</button>
+        <a class="small" href="product.html?id=p-a-2">View</a>
+      </div>
+    </div>
+    
+    <div class="card-item">
+      <img src="https://via.placeholder.com/520x380?text=Prod3" alt="Product 3">
+      <div class="badge">World Cup 2026</div>
+      <h3 style="margin-top:8px">Product 3</h3>
+      <p class="small" style="margin-top:6px">High-quality fan gear.</p>
+      <div class="price">$32.989999999999995</div>
+      <div style="margin-top:8px;display:flex;gap:8px">
+        <button class="cta" data-add='{"id": "p-a-3", "title": "Product 3", "price": 32.989999999999995}'>Add to Cart</button>
+        <a class="small" href="product.html?id=p-a-3">View</a>
+      </div>
+    </div>
+    </section><section class='container section'><h2 class='section-heading'>HowItWorks</h2><div class='grid-2'><div><h3>Fast Checkout</h3><p class='small'>Simple flow with secure payments.</p></div><div><h3>Bulk Orders</h3><p class='small'>Tiered discounts for clubs and retailers.</p></div></div></section><section class='container section'><h2 class='section-heading'>Charity</h2><div class='small'>We donate 5% of each World Cup product to youth football programs. Transparent reporting quarterly.</div></section><section class='container section'><h2 class='section-heading'>Categories</h2><div class='features'><div class='feature'>Sportswear</div><div class='feature'>Custom</div><div class='feature'>Cultural</div></div></section><section class='container section'><h2 class='section-heading'>FAQ</h2><div class='small'><strong>Q:</strong> When will my order ship?<br><strong>A:</strong> Within 3–7 days for in-stock items.</div></section><section class='container section'><h2 class='section-heading'>CTA</h2><div><a class='cta' href='shop.html'>Browse full collection</a> <a class='cta' href='customize.html' style='background:var(--accent);color:#000'>Customize a kit</a></div></section><section class='container section'><div class='small'><h3>Your Cart</h3><p class='small'>Items stored locally in your browser for this preview. Checkout simulated.</p></div></section><section class='container section'><div class='small'><h3>Order Summary</h3><p class='small'>Subtotal, donation option, shipping estimates.</p></div></section><section class='container section'><div class='small'><h3>Secure Checkout</h3><p class='small'>Payments are processed via secure gateways in production.</p></div></section><section class='container section'><div class='small center'><a class='cta' href='checkout.html'>Proceed to Checkout</a></div></section></main>
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="logo">Shopsery</div>
+            <div class="small">Shopsery — Official World Cup 2026 Fan & Custom Kits</div>
+          </div>
+          <div>
+            <h4>Shop</h4>
+            <div><a href="shop.html">All Products</a></div>
+            <div><a href="customize.html">Customize</a></div>
+            <div><a href="wholesale.html">Wholesale</a></div>
+          </div>
+          <div>
+            <h4>Support</h4>
+            <div><a href="faq.html">FAQ</a></div>
+            <div><a href="contact.html">Contact</a></div>
+            <div><a href="about.html">Charity</a></div>
+          </div>
+          <div>
+            <h4>Trust</h4>
+            <div class="small">Secure checkout • 30-day returns • Verified reviews</div>
+            <div style="margin-top:12px"><span class="tag">Charity: 5% donated</span></div>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:18px" class="small">© 2025 Shopsery. All rights reserved.</div>
+      </div>
+    </footer>
+    <script src="script.js"></script></body></html>
